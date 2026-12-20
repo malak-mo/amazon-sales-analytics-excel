@@ -2,25 +2,32 @@
 
 A three-page Excel dashboard on four years of Amazon-style order data: business overview, product profitability, and shipping and regions.
 
-![Business overview](screenshots/01-business-overview.png)
-
 ## The question it answers
 Where does the business actually make its money, which products lose it, and how do region and shipping choice change the picture?
 
 ## What it shows
 Three pages, each driven by a Year slicer so every chart can be filtered to 2015, 2016, 2017 or 2018.
 
-**1. Business Overview**
+### 1. Business Overview
+![Business Overview](screenshots/01-business-overview.png)
+*Business Overview: the headline numbers, sales by segment and category, and the four-year sales trend.*
+
 - KPI cards: 5,009 total orders, $2,297,200.86 total sales, $286,397.02 total profit, 12.47% profit margin.
 - Sales by segment and sales by category.
 - Monthly sales trend across the full four years.
 
-**2. Products & Profit Analysis**
+### 2. Products and Profit Analysis
+![Products and Profit Analysis](screenshots/02-products-and-profit.png)
+*Products and Profit Analysis: profit and loss by sub-category, and the top 10 products by profit.*
+
 - KPI cards: product sales, product profit, 37,873 units sold, 15.62% average discount.
 - Profit by sub-category, and a separate chart of the sub-categories that lose money.
 - Top 10 products by profit.
 
-**3. Shipping & Regions Analysis**
+### 3. Shipping and Regions Analysis
+![Shipping and Regions Analysis](screenshots/03-shipping-and-regions.png)
+*Shipping and Regions Analysis: ship mode, shipping days, and sales and profit by region.*
+
 - KPI cards: 3.96 average shipping days, 264 same-day shipments, top ship mode share, top region sales.
 - Orders by ship mode and average shipping days per mode.
 - Sales and profit by region, and the top 5 states by profit.
