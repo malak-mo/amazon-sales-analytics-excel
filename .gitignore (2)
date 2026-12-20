@@ -1,0 +1,11 @@
+# Excel lock files
+~$*
+*.tmp
+
+# Power BI temp
+*.pbix.lock
+*.pbix~
+
+# OS
+.DS_Store
+Thumbs.db
