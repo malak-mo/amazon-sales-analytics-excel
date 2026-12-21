@@ -46,21 +46,21 @@ Tables is the one place where a pricing decision would change the result: it los
 Microsoft Excel: Power Query for the data import, PivotTables and PivotCharts for every visual, a Year slicer on each page, and a custom dashboard layout.
 
 ## Files
-- `excel/amazon-sales-dashboard.xlsx`: the workbook, with the three dashboard pages, the pivot tables behind them on `pivot tablem`, the Power Query output on `Sheet1`, and the raw table on `Dataset`.
-- `data/amazon-sales-clean.csv`: the `Dataset` sheet exported as CSV, 9,994 rows, dates as ISO and text trimmed.
-- `screenshots/`: the three dashboard pages as images.
+- \`excel/amazon-sales-dashboard.xlsx\`: the workbook, with the three dashboard pages, the pivot tables behind them on \`pivot tablem\`, the Power Query output on \`Sheet1\`, and the raw table on \`Dataset\`.
+- \`data/amazon-sales-clean.csv\`: the \`Dataset\` sheet exported as CSV, 9,994 rows, dates as ISO and text trimmed.
+- \`screenshots/\`: the three dashboard pages as images.
 
 ## How to open it
-Download the `.xlsx` and open it in Excel 2016 or later. If Excel opens it in Protected View, click **Enable Editing**. Use the Year slicer at the top of each page to filter, and switch pages with the buttons on the left.
+Download the \`.xlsx\` and open it in Excel 2016 or later. If Excel opens it in Protected View, click **Enable Editing**. Use the Year slicer at the top of each page to filter, and switch pages with the buttons on the left.
 
 ## Dataset
-`Dataset` sheet: 9,994 order lines covering 5,009 orders from January 2015 to December 2018, with order and ship dates, ship mode, customer and segment, city, state and region, product, category and sub-category, sales, quantity, discount, profit and a precomputed `shipping days` column.
+\`Dataset\` sheet: 9,994 order lines covering 5,009 orders from January 2015 to December 2018, with order and ship dates, ship mode, customer and segment, city, state and region, product, category and sub-category, sales, quantity, discount, profit and a precomputed \`shipping days\` column.
 
 Source: project dataset used for this analysis. _Add the original source (course, Kaggle or internship) if there was one._
 
-Data quality: no duplicate rows, 11 rows missing `Postal Code` and nothing else missing, and `shipping days` is calculated as Ship Date minus Order Date.
+Data quality: no duplicate rows, 11 rows missing \`Postal Code\` and nothing else missing, and \`shipping days\` is calculated as Ship Date minus Order Date.
 
 ---
 
 **Malak Mohammed Salah** · Junior Data Analyst · BIS graduate, Modern Academy (GPA 3.85, High Distinction)
-[LinkedIn](https://linkedin.com/in/malak-mohammed-salah) · [GitHub](https://github.com/malak-mo) · malakmsalah23@gmail.com
+[LinkedIn](https://www.linkedin.com/in/malak-mohammed-salah-0956192b1) · [GitHub](https://github.com/malak-mo) · malakmsalah23@gmail.com
